@@ -6,6 +6,12 @@
   <strong> Intelligent IT Infrastructure Management Through Autonomous Agents</strong>
 </p>
 
+<p align="">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
+  <a href="CONTRIBUTING.md"><img alt="Contributions Welcome" src="https://img.shields.io/badge/contributions-welcome-brightgreen.svg"></a>
+  <a href="CODE_OF_CONDUCT.md"><img alt="Code of Conduct" src="https://img.shields.io/badge/Code%20of%20Conduct-2.1-4baaaa.svg"></a>
+</p>
+
 ---
 
 ##  Overview
@@ -310,9 +316,26 @@ GET /health/live     # Liveness probe
 GET /metrics         # Prometheus metrics
 ```
 
-<p align="center">
-  <strong>Built with ❤️ by the MIRAI Team</strong>
-</p>
+---
+
+##  Contributing
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on reporting issues, proposing features, and submitting pull requests. This project follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+---
+
+##  Maintainers
+
+AURA is maintained by:
+
+- **Harpreet Singh** — [@Singhharpreet03](https://github.com/Singhharpreet03)
+- **Rashmeet Singh** — [@rash-meet](https://github.com/rash-meet)
+
+---
+
+##  License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
