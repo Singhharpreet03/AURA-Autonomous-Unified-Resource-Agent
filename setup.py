@@ -58,7 +58,7 @@ setup(
             'aura-agent-start = agent.server:aura_service', 
         ],
     },
-    author='Harpreet Singh',
+    author='Harpreet Singh, Rashmeet Singh',
     description='AURA - Autonomous Unified Resource Agent',
-    license='unliscensed',
+    license='MIT',
 )
